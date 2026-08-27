@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Paella Tradicional en Ciutadella de Menorca | Paso a Paso</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,400&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Hero Header -->
+  <header class="hero">
+    <div class="overlay"></div>
+    <div class="container hero-content">
+      <span class="badge">Gastronomía de Menorca</span>
+      <h1>Paella de Ciutadella</h1>
+      <p class="subtitle">Guía paso a paso con productos frescos del Mercat Municipal y el sabor auténtico del Mediterráneo menorquín.</p>
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="stat-icon">⏱️</span>
+          <span>Prep: 30 min</span>
+        </div>
+        <div class="stat">
+          <span class="stat-icon">🔥</span>
+          <span>Cocción: 20 min</span>
+        </div>
+        <div class="stat">
+          <span class="stat-icon">📍</span>
+          <span>Ciutadella de Menorca</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-layout">
+    
+    <!-- Dónde Comprar en Ciutadella -->
+    <section class="card markets-section" id="donde-comprar">
+      <h2>🛒 ¿Dónde comprar los ingredientes en Ciutadella?</h2>
+      <p class="section-desc">Para que una paella salga increíble en Ciutadella, el secreto está en la materia prima local. Aquí tenés los puntos clave de la ciudad:</p>
+      
+      <div class="markets-grid">
+        <div class="market-card highlight">
+          <div class="market-header">
+            <span class="market-icon">🐟</span>
+            <div>
+              <h3>Mercat Municipal de Ciutadella</h3>
+              <span class="market-tag">Pescado y Marisco Fresco</span>
+            </div>
+          </div>
+          <p class="market-address">📍 Plaça de la Llibertat (Mercat des Peix)</p>
+          <ul>
+            <li><strong>Gamba Roja de Menorca:</strong> El producto estrella. Pedila en los puestos centrales del mercado.</li>
+            <li><strong>Sepia de la Isla (Sépia de la mar):</strong> Crucial para dar sabor y color al sofrito.</li>
+            <li><strong>Cigalas y Pescado de Roca:</strong> Para preparar un <em>fumet</em> (caldo) casero inolvidable.</li>
+          </ul>
+        </div>
+
+        <div class="market-card">
+          <div class="market-header">
+            <span class="market-icon">🥩</span>
+            <div>
+              <h3>Carnicerías Tradicionales del Centro</h3>
+              <span class="market-tag">Pollo, Conejo y Cerdo</span>
+            </div>
+          </div>
+          <p class="market-address">📍 Ses Voltes / Celler d'es Born</p>
+          <ul>
+            <li><strong>Pollo de campo y conejo:</strong> Si optás por paella mixta o de carne.</li>
+            <li><strong>Costilla de cerdo o magro:</strong> Cortado a trozos pequeños para sofrito.</li>
+          </ul>
+        </div>
+
+        <div class="market-card">
+          <div class="market-header">
+            <span class="market-icon">🥬</span>
+            <div>
+              <h3>Agromart y Verdulerías de Proximidad</h3>
+              <span class="market-tag">Verduras de la Huerta Menorquina</span>
+            </div>
+          </div>
+          <p class="market-address">📍 Camí de Maó / Núcleo Urbano</p>
+          <ul>
+            <li><strong>Tomàtiga de Ramellet:</strong> Tomate de colgar autóctono, imprescindible para el sofrito.</li>
+            <li><strong>Bajoqueta / Mongeta:</strong> Judía verde plana fresca y pimiento rojo local.</li>
+          </ul>
+        </div>
+
+        <div class="market-card">
+          <div class="market-header">
+            <span class="market-icon">🌾</span>
+            <div>
+              <h3>Supermercados Locales (Binipreu / Spar / Diskont)</h3>
+              <span class="market-tag">Arroz y Especias</span>
+            </div>
+          </div>
+          <p class="market-address">📍 Av. de la Constitución / Polígono de Ciutadella</p>
+          <ul>
+            <li><strong>Arroz Bomba o Sénia:</strong> Absorbe todo el caldo sin pasarse.</li>
+            <li><strong>Azafrán en hebra:</strong> El toque de color y aroma mediterráneo natural.</li>
+            <li><strong>Aceite de Oliva Virgen Extra (AOVE):</strong> Preferentemente con D.O. Balears.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Calculadora de Ingredientes -->
+    <section class="card ingredients-section" id="ingredientes">
+      <div class="ingredients-header">
+        <h2>🥘 Ingredientes Necesarios</h2>
+        <div class="servings-control">
+          <label for="servings-input">Personas:</label>
+          <button id="btn-minus" aria-label="Disminuir raciones">-</button>
+          <span id="servings-count">4</span>
+          <button id="btn-plus" aria-label="Aumentar raciones">+</button>
+        </div>
+      </div>
+
+      <div class="ingredients-content">
+        <ul class="ingredients-list" id="ingredients-list">
+          <!-- Generado dinámicamente con JS -->
+        </ul>
+      </div>
+    </section>
+
+    <!-- Paso a Paso con Temporizador -->
+    <section class="card steps-section" id="receta">
+      <h2>🔥 Paso a Paso: Elaboración de la Paella</h2>
+      <p class="section-desc">Seguí estos pasos en orden. Marcá los pasos completados para llevar el control.</p>
+
+      <!-- Temporizador Integrado -->
+      <div class="timer-widget">
+        <div class="timer-info">
+          <h3>⏱️ Temporizador de Cocción</h3>
+          <p>Usalo durante el paso 4 y 5 para controlar el arroz.</p>
+        </div>
+        <div class="timer-display">
+          <span id="timer-minutes">18</span>:<span id="timer-seconds">00</span>
+        </div>
+        <div class="timer-controls">
+          <button id="btn-timer-start" class="btn btn-primary">Iniciar 18 min</button>
+          <button id="btn-timer-pause" class="btn btn-secondary" disabled>Pausar</button>
+          <button id="btn-timer-reset" class="btn btn-outline">Resetear</button>
+        </div>
+      </div>
+
+      <div class="steps-list">
+        
+        <article class="step-card" data-step="1">
+          <div class="step-checkbox">
+            <input type="checkbox" id="step-1">
+          </div>
+          <div class="step-body">
+            <span class="step-number">Paso 1</span>
+            <h3>Preparación del Fumet (Caldo de Pescado)</h3>
+            <p>En una olla aparte, poné a hervir las morrallas de pescado de roca compradas en el Mercat Municipal con un chorro de aceite, una cabeza de ajo, cebolla y perejil. Mantenelo bien caliente a fuego lento durante toda la cocción.</p>
+          </div>
+        </article>
+
+        <article class="step-card" data-step="2">
+          <div class="step-checkbox">
+            <input type="checkbox" id="step-2">
+          </div>
+          <div class="step-body">
+            <span class="step-number">Paso 2</span>
+            <h3>Marcar el Marisco de Ciutadella</h3>
+            <p>Poné la paella a fuego medio con un buen chorro de Aceite de Oliva Virgen Extra. Dorá ligeramente las gambas rojas y las cigalas durante 1 minuto por lado (solo sellar). Retiralas y reservalas en un plato aparte para agregarlas al final.</p>
+          </div>
+        </article>
+
+        <article class="step-card" data-step="3">
+          <div class="step-checkbox">
+            <input type="checkbox" id="step-3">
+          </div>
+          <div class="step-body">
+            <span class="step-number">Paso 3</span>
+            <h3>El Sofrito Menorquín</h3>
+            <p>En el mismo aceite con los jugos del marisco, agregá la sepia cortada a trocitos pequeños hasta que empiece a chisporrotear. Sumá el pimiento rojo troceado, los ajos picados y finalmente la <em>tomàtiga de ramellet</em> rallada. Cociná a fuego suave hasta obtener un sofrito oscuro y concentrado.</p>
+          </div>
+        </article>
+
+        <article class="step-card" data-step="4">
+          <div class="step-checkbox">
+            <input type="checkbox" id="step-4">
+          </div>
+          <div class="step-body">
+            <span class="step-number">Paso 4</span>
+            <h3>Nacarar el Arroz y Añadir el Azafrán</h3>
+            <p>Agregá el arroz Bomba a la paella y sofríelo junto con el sofrito durante 2 minutos hasta que el grano esté translúcido (nacarado). Añadí las hebras de azafrán tostadas y una cucharadita de pimentón dulce (cuidando que no se queme).</p>
+          </div>
+        </article>
+
+        <article class="step-card" data-step="5">
+          <div class="step-checkbox">
+            <input type="checkbox" id="step-5">
+          </div>
+          <div class="step-body">
+            <span class="step-number">Paso 5</span>
+            <h3>Cocción del Arroz (18 a 20 Minutos)</h3>
+            <p>Verté el fumet hirviendo (la proporción es de 3 partes de caldo por 1 de arroz Bomba). Mantené a fuego vivo durante los primeros 8-10 minutos. Luego bajá a fuego medio-suave los siguientes 8 minutos. Colocá las gambas rojas reservadas por encima en los últimos 3 minutos.</p>
+          </div>
+        </article>
+
+        <article class="step-card" data-step="6">
+          <div class="step-checkbox">
+            <input type="checkbox" id="step-6">
+          </div>
+          <div class="step-body">
+            <span class="step-number">Paso 6</span>
+            <h3>El Socarrat y Reposo Obligatorio</h3>
+            <p>Si querés conseguir el crujiente característico en el fondo (<em>socarrat</em>), subí el fuego al máximo en el último minuto hasta escuchar un chispazo sutil. Apagá el fuego, cubrí la paella con un paño limpio o papel de cocina y dejala reposar 5 minutos antes de servir.</p>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>Bon Profit! 🥘 Disfrutá de tu paella al estilo de Ciutadella de Menorca.</p>
+      <small>Hecho para amantes de la cocina tradicional mediterránea.</small>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
